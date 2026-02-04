@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Cafe</title>
+
+  <!-- ===== CSS START ===== -->
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background:#f5f5f5;
+      color:#333;
+    }
+
+    header{
+      background:#6f4e37;
+      color:white;
+      padding:20px;
+      text-align:center;
+    }
+
+    header h1{
+      font-size:32px;
+    }
+
+    nav{
+      display:flex;
+      justify-content:center;
+      gap:20px;
+      background:#5a3d2b;
+      padding:10px;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      font-weight:bold;
+    }
+
+    nav a:hover{
+      text-decoration:underline;
+    }
+
+    .hero{
+      padding:40px 20px;
+      text-align:center;
+      background:white;
+    }
+
+    .hero h2{
+      margin-bottom:10px;
+    }
+
+    .hero p{
+      margin-bottom:20px;
+    }
+
+    .btn{
+      padding:12px 20px;
+      background:#6f4e37;
+      color:white;
+      border:none;
+      border-radius:5px;
+      cursor:pointer;
+      text-decoration:none;
+      display:inline-block;
+    }
+
+    .btn:hover{
+      background:#5a3d2b;
+    }
+
+    .section{
+      padding:30px 20px;
+      background:#ffffff;
+      margin:20px;
+      border-radius:8px;
+    }
+
+    .menu-item{
+      display:flex;
+      justify-content:space-between;
+      margin-bottom:10px;
+      border-bottom:1px dashed #ccc;
+      padding-bottom:5px;
+    }
+
+    footer{
+      background:#6f4e37;
+      color:white;
+      text-align:center;
+      padding:15px;
+      margin-top:20px;
+    }
+
+    @media(max-width:600px){
+      header h1{
+        font-size:24px;
+      }
+    }
+  </style>
+  <!-- ===== CSS END ===== -->
+</head>
+
+<body>
+
+  <header>
+    <h1>My Cafe</h1>
+    <p>Fresh Coffee • Tasty Snacks • Good Vibes</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#menu">Menu</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section class="hero">
+    <h2>Welcome to My Cafe ☕</h2>
+    <p>Best place to relax and enjoy coffee with friends.</p>
+    <a class="btn" href="tel:9876543210">📞 Call Now</a>
+    <a class="btn" style="margin-left:10px;" href="https://wa.me/919876543210">💬 WhatsApp</a>
+  </section>
+
+  <section id="about" class="section">
+    <h2>About Us</h2>
+    <p>
+      My Cafe is a cozy place where you can enjoy freshly brewed coffee,
+      delicious snacks, and peaceful time with your friends and family.
+    </p>
+  </section>
+
+  <section id="menu" class="section">
+    <h2>Our Menu</h2>
+
+    <div class="menu-item">
+      <span>☕ Coffee</span>
+      <span>₹80</span>
+    </div>
+
+    <div class="menu-item">
+      <span>🍵 Tea</span>
+      <span>₹30</span>
+    </div>
+
+    <div class="menu-item">
+      <span>🥪 Sandwich</span>
+      <span>₹120</span>
+    </div>
+
+    <div class="menu-item">
+      <span>🍔 Burger</span>
+      <span>₹150</span>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <h2>Contact Us</h2>
+    <p><b>Address:</b> Your Cafe Address Here</p>
+    <p><b>Phone:</b> 9876543210</p>
+    <p><b>Timing:</b> 9:00 AM – 10:00 PM</p>
+
+    <button class="btn" onclick="showMessage()">Book a Table</button>
+  </section>
+
+  <footer>
+    <p>© 2026 My Cafe. All Rights Reserved.</p>
+  </footer>
+
+  <!-- ===== JS START ===== -->
+  <script>
+    function showMessage(){
+      alert("Thank you! Please call us to book a table 😊");
+    }
+  </script>
+  <!-- ===== JS END ===== -->
+
+</body>
+</html>
